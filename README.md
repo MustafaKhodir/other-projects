@@ -65,7 +65,7 @@ Real runs of my Java, C and Python programs, recorded straight from the code. MA
 
 The Java and C programs back to back with captions:
 
-https://github.com/user-attachments/assets/fb265315-95c4-4dc7-a651-7931dacf88bb
+https://github.com/user-attachments/assets/8e118689-199c-4b02-a55e-ee28ee45de6d
 
 The same video is in the repo as [other-projects-tour.mp4](media/demo/other-projects-tour.mp4) (82 s).
 
