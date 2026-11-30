@@ -1,0 +1,43 @@
+Please enter:
+1 to print 10 largest cities
+2 to print 10 smallest cities
+3 to enter a country and print cities from this country
+4 to enter a latitude and longitude and print 10 closest cities
+
+Tokyo located at 35.6897 latitude 139.6922 longitude in Japan with a population of 37977000
+Jakarta located at -6.2146 latitude 106.8451 longitude in Indonesia with a population of 34540000
+Delhi located at 28.66 latitude 77.23 longitude in India with a population of 29617000
+Mumbai located at 18.9667 latitude 72.8333 longitude in India with a population of 23355000
+Manila located at 14.6 latitude 120.9833 longitude in Philippines with a population of 23088000
+Shanghai located at 31.1667 latitude 121.4667 longitude in China with a population of 22120000
+São Paulo located at -23.5504 latitude -46.6339 longitude in Brazil with a population of 22046000
+Seoul located at 37.56 latitude 126.99 longitude in Korea, South with a population of 21794000
+Mexico City located at 19.4333 latitude -99.1333 longitude in Mexico with a population of 20996000
+Guangzhou located at 23.1288 latitude 113.259 longitude in China with a population of 20902000
+
+1 to print 10 largest cities
+2 to print 10 smallest cities
+3 to enter a country and print cities from this country
+4 to enter a latitude and longitude and print 10 closest cities
+
+Enter latitude:
+
+Enter longitude:
+
+London located at 51.5072 latitude -0.1275 longitude in United Kingdom with a population of 10979000
+Islington located at 51.544 latitude -0.1027 longitude in United Kingdom with a population of 206125
+Tottenham located at 51.588 latitude -0.072 longitude in United Kingdom with a population of 129237
+Croydon located at 51.3727 latitude -0.1099 longitude in United Kingdom with a population of 192064
+Ilford located at 51.5588 latitude 0.0855 longitude in United Kingdom with a population of 168168
+Enfield located at 51.6522 latitude -0.0808 longitude in United Kingdom with a population of 132640
+Harrow located at 51.5836 latitude -0.3464 longitude in United Kingdom with a population of 149246
+Romford located at 51.5768 latitude 0.1801 longitude in United Kingdom with a population of 122854
+Saint Albans located at 51.755 latitude -0.336 longitude in United Kingdom with a population of 147373
+Slough located at 51.51 latitude -0.59 longitude in United Kingdom with a population of 164455
+
+1 to print 10 largest cities
+2 to print 10 smallest cities
+3 to enter a country and print cities from this country
+4 to enter a latitude and longitude and print 10 closest cities
+
+Goodbye!
