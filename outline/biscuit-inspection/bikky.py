@@ -2,7 +2,7 @@
 # Function names, structure and comments are shown. The working logic is removed.
 # Copyright 2026 Mustafa Khodir. All rights reserved.
 
-# taskfile is the scoring module supplied with the dataset and is not included here.
+# taskfile is the scoring code that came with the dataset and is not included here.
 import sys, argparse, datetime, time, numpy, cv2, taskfile
 
 def threshold(channel):

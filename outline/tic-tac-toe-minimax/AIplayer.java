@@ -6,6 +6,8 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
 
+// Board, Point and PointsAndScores are the other classes of the game and are not included here.
+
 // The computer player. It searches the game tree with minimax and alpha
 // beta pruning, and once the search gets deeper than 6 moves it stops and
 // scores the board with a heuristic instead, because a full search of a

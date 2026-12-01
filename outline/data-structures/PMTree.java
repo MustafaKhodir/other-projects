@@ -13,6 +13,7 @@ import java.util.Stack;
 // main builds the tree, asks for the 10th, 20th, 30th, 40th and 50th
 // shortest tenure, prints the 10 and 20 shortest, then deletes the
 // INCOMPLETE set from PMList and prints the 10 shortest that are left.
+// INCOMPLETE is a fixed list of tenures in PMList, used to test deletion.
 // PMList holds the supplied prime minister data and is not included here.
 public class PMTree {
 

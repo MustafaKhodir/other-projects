@@ -14,10 +14,9 @@ public class MST {
     static boolean trace = false;
 
     /**
-     * Main method to test our code.
+     * Prints the weight of a sample graph and its MST, then the average
+     * weights over 100 random graphs of 50 vertices.
      * Run with "trace 50" to print one random graph and every MST step instead.
-     *
-     * @param args
      */
     public static void main(String[] args) { throw new UnsupportedOperationException("removed"); }
 
