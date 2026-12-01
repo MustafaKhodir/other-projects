@@ -2,7 +2,7 @@
 
 A Java program that finds the minimum spanning tree of a weighted graph. It builds any spanning tree first with breadth first search, then tries every edge outside the tree: if that edge is lighter than the longest edge on the tree path between its two ends, the two are swapped. When no swap is left the tree is minimal. It is a simplified version of the idea behind Chazelle's MST algorithm. Language: Java.
 
-This started as a data structures and algorithms exercise. We were given the `Graph`, `MatrixGraph` and `Edge` classes and a sample graph. The `MST` class is my work. My first version in 2022 was unfinished: the spanning tree method returned nothing and the MST tests were commented out. This version completes it and passes every test that came with the starter classes.
+The `Graph`, `MatrixGraph` and `Edge` classes and a sample graph were supplied, so they are not my code. The `MST` class is my work. My first version in 2022 was unfinished: the spanning tree method returned nothing and the MST tests were commented out. This version completes it and passes every test that came with the starter classes.
 
 What it does:
 
