@@ -35,7 +35,7 @@ There are two kinds of mistake, and they do not cost the same. Rejecting a good 
 
 | Problem | What went wrong | How it is handled now | Result |
 | --- | --- | --- | --- |
-| Overlapped round biscuits (179) | Two cookies almost on top of each other still looked round enough, so they **passed** | A round biscuit must also be as wide as it is long, within 12%. Two overlapped circles are longer one way | Rejected, as it should be |
+| Overlapped round biscuits (179) | Two biscuits almost on top of each other still looked round enough, so they **passed** | A round biscuit must also be as wide as it is long, within 12%. Two overlapped circles are longer one way | Rejected, as it should be |
 | Stacked rectangles (193) | Two custard creams slightly offset filled their rectangle well enough, so they **passed** | A rectangle must have clean corners. The offset leaves a step in the outline, measured as the deepest notch in the edge | Rejected, as it should be |
 | White ring biscuits (056, 057) | White has almost no yellow, so the colour step only found part of the biscuit | If the colour contrast between biscuit and table is weak, it uses the lightness channel instead | Both now pass correctly |
 | Two round biscuits touching (176) | Two circles side by side looked like one odd shape | An outline that fails is split with a distance transform and a watershed. It passes only if every half is a clean, round circle, so overlaps stay rejected | Now passes correctly |

@@ -21,11 +21,11 @@ The source code is private. Selected parts are available to employers for techni
 
 ## What's in this repo
 
-- `outline/` outline files for the main programs: function names, structure and comments only. The working logic is in the private repository.
+- `outline/`: outline files for the main programs: function names, structure and comments only. The working logic is in the private repository.
 
 ## Demo
 
-Real runs of my Java, C and Python programs, recorded straight from the code. MATLAB was not available for these recordings, so the MATLAB folders have a short write up only.
+Real runs of my Java, C and Python programs, recorded straight from the code. MATLAB was not available for these recordings, so the MATLAB folders have a short write-up only.
 
 **Polygon drawing app.** The Swing window drawing six regular polygons from their side lengths.
 
