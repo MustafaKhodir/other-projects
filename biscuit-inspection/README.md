@@ -19,11 +19,11 @@ The thresholds were set by looking at the photos, so I also tested it fairly. Th
 
 ## How it works
 
-1. Colour. The photo is converted to the Lab colour space and the b channel is kept. Biscuits are yellow and brown, so they sit high on b, while grey, black and blue tables sit low.
-2. A threshold per photo. Otsu's method picks the threshold from each photo's own histogram instead of one fixed number.
-3. Clean up. An opening removes crumbs and specks, a closing fills small gaps in the outline.
-4. Measure each outline. For every object big enough to be a biscuit it measures how much of its smallest enclosing circle it fills, how much of its smallest rotated rectangle it fills, how solid it is against its convex hull, how long it is for its width, and how deep the notches in its edge go.
-5. Decide. A photo passes only if every biscuit in it is clearly whole and of the same kind. Each result comes with a reason, for example "notched corners, looks stacked or broken", so an operator can see why a photo was rejected.
+1. **Colour.** The photo is converted to the Lab colour space and the b channel is kept. Biscuits are yellow and brown, so they sit high on b, while grey, black and blue tables sit low.
+2. **A threshold per photo.** Otsu's method picks the threshold from each photo's own histogram instead of one fixed number.
+3. **Clean up.** An opening removes crumbs and specks, a closing fills small gaps in the outline.
+4. **Measure each outline.** For every object big enough to be a biscuit it measures how much of its smallest enclosing circle it fills, how much of its smallest rotated rectangle it fills, how solid it is against its convex hull, how long it is for its width, and how deep the notches in its edge go.
+5. **Decide.** A photo passes only if every biscuit in it is clearly whole and of the same kind. Each result comes with a reason, for example "notched corners, looks stacked or broken", so an operator can see why a photo was rejected.
 
 The output is in the dataset's FACT format, one `result` line per photo, so it can be scored with the dataset's own tools.
 
