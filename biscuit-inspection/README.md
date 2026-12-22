@@ -19,17 +19,17 @@ The thresholds were set by looking at the photos, so I also tested it fairly. Th
 
 ## How it works
 
-1. **Colour, not brightness.** The photo is converted to the Lab colour space and the b channel is kept. Biscuits are yellow and brown, so they sit high on b, while grey, black and blue tables sit low.
-2. **A threshold per photo.** Otsu's method picks the threshold from each photo's own histogram instead of one fixed number.
-3. **Clean up.** An opening removes crumbs and specks, a closing fills small gaps in the outline.
-4. **Measure each outline.** For every object big enough to be a biscuit it measures how much of its smallest enclosing circle it fills, how much of its smallest rotated rectangle it fills, how solid it is against its convex hull, how long it is for its width, and how deep the notches in its edge go.
-5. **Decide.** A photo passes only if every biscuit in it is clearly whole and of the same kind. Each result comes with a reason, for example "notched corners, looks stacked or broken", so an operator can see why a photo was rejected.
+1. Colour. The photo is converted to the Lab colour space and the b channel is kept. Biscuits are yellow and brown, so they sit high on b, while grey, black and blue tables sit low.
+2. A threshold per photo. Otsu's method picks the threshold from each photo's own histogram instead of one fixed number.
+3. Clean up. An opening removes crumbs and specks, a closing fills small gaps in the outline.
+4. Measure each outline. For every object big enough to be a biscuit it measures how much of its smallest enclosing circle it fills, how much of its smallest rotated rectangle it fills, how solid it is against its convex hull, how long it is for its width, and how deep the notches in its edge go.
+5. Decide. A photo passes only if every biscuit in it is clearly whole and of the same kind. Each result comes with a reason, for example "notched corners, looks stacked or broken", so an operator can see why a photo was rejected.
 
 The output is in the dataset's FACT format, one `result` line per photo, so it can be scored with the dataset's own tools.
 
 ## Safety: where it went wrong and how it is handled
 
-There are two kinds of mistake, and they do not cost the same. Rejecting a good biscuit loses one biscuit. Passing a broken or stacked one sends a bad pack to a customer. So the rule is simple: **if the program is not sure, it rejects.** Before these changes it made 9 mistakes on the test set, and 2 of them were unsafe. Here is each one and what was done about it.
+There are two kinds of mistake, and they do not cost the same. Rejecting a good biscuit loses one biscuit. Passing a broken or stacked one sends a bad pack to a customer. So if the program is not sure, it rejects. Before these changes it made 9 mistakes on the test set, and 2 of them were unsafe. Here is each one and what was done about it.
 
 ![The four hard cases: a white biscuit, two touching biscuits, two overlapped biscuits and two stacked rectangles](safety-cases.jpg)
 
@@ -42,7 +42,7 @@ There are two kinds of mistake, and they do not cost the same. Rejecting a good 
 | Thin bourbons (203, 204) | Their ridged edges look like notches, so the corner check rejects them | Left as a safe reject on purpose. Loosening the corner check would let stacked biscuits through | Still rejected, the safe way |
 | Label file (190, 191) | Two rectangles side by side are labelled round in the dataset's label file | Nothing to fix in the code. The program says rectangular, which is right | Counted as wrong by the scorer |
 
-**What the held out test showed.** In one half of the split there was no stacked rectangle to learn from, so the corner limit was set too loose and photo 193 passed. A safety rule can only be tuned on examples of the failure it guards against. On a real line I would handle that by:
+**What the held out test showed.** In one half of the split there was no stacked rectangle to learn from, so the corner limit was set too loose and photo 193 passed. On a real line I would handle that by:
 
 - collecting more photos of stacked and broken biscuits for every product before setting limits
 - leaving a margin on the safe side of each limit rather than the tightest value that fits the data
@@ -59,12 +59,12 @@ The full 59 second run is [biscuit-inspection.mp4](../media/demo/biscuit-inspect
 
 ## What's in this folder
 
-- [outline/biscuit-inspection/bikky.py](../outline/biscuit-inspection/bikky.py) the program with its structure, comments and function names. The working logic is in the private repository.
+- [outline/biscuit-inspection/bikky.py](../outline/biscuit-inspection/bikky.py): the program with its structure, comments and function names. The working logic is in the private repository.
 - the demo video and GIF in [media/demo](../media/demo), and the two stills in this folder.
 
 ## Skills
 
-OpenCV, colour spaces, Otsu thresholding, morphology, contour analysis, convexity defects, distance transform and watershed, fail safe design, honest evaluation with a held out split, Python.
+OpenCV, colour spaces, Otsu thresholding, morphology, contour analysis, convexity defects, distance transform and watershed, fail safe design, testing on a held out split, Python.
 
 ## Source code
 
