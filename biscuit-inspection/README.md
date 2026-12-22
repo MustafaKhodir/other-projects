@@ -42,7 +42,7 @@ There are two kinds of mistake, and they do not cost the same. Rejecting a good 
 | Thin bourbons (203, 204) | Their ridged edges look like notches, so the corner check rejects them | Left as a safe reject on purpose. Loosening the corner check would let stacked biscuits through | Still rejected, the safe way |
 | Label file (190, 191) | Two rectangles side by side are labelled round in the dataset's label file | Nothing to fix in the code. The program says rectangular, which is right | Counted as wrong by the scorer |
 
-**What the held out test showed.** In one half of the split there was no stacked rectangle to learn from, so the corner limit was set too loose and photo 193 passed. On a real line I would handle that by:
+**What the held out test showed.** In one half of the split there was no stacked rectangle to learn from, so the corner limit was set too loose and photo 193 passed. A limit like that needs examples of the fault in the photos it is set on. On a real line I would handle that by:
 
 - collecting more photos of stacked and broken biscuits for every product before setting limits
 - leaving a margin on the safe side of each limit rather than the tightest value that fits the data
